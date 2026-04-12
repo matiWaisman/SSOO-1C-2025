@@ -16,4 +16,4 @@ Ke_context_switch(PCB* pcb_0, PCB* pcb_1){
     set_current_process(pcb_1->P_ID); // asigna al proceso con el pid como el siguiente a ejecutarse, entiendo que tambien carga el valor del ip al del nuevo proceso y tambien los registros
     ret(); // desapila el tope de la pila y reemplaza el PC
 }
-```c
+```
