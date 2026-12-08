@@ -62,7 +62,7 @@ En total hay 14 Page Faults.
 
 ### Usando Second Chance (Tengo que pasarlo a MarkDown)
 
-![alt text](tabla5.png)
+![alt text](img/tabla5.png)
 
 En total hay 10 Page Faults
 
